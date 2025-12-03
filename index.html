@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Store - Belanja Fashion Online</title>
+    <link rel="stylesheet" href="style.css"> </head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>🛍️ Fashion Store</h1>
+            <nav>
+                <button class="nav-btn" onclick="showSection('products')">Beranda</button>
+                <button class="nav-btn" onclick="showSection('cart')">
+                    Keranjang
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+                <button class="nav-btn" onclick="showSection('orders')">Riwayat</button>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div id="products" class="section active">
+            <h2>Koleksi Fashion Terbaru</h2>
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+
+        <div id="cart" class="section">
+            <h2>Keranjang Belanja</h2>
+            <div id="cartItems"></div>
+            <div id="cartSummary"></div>
+        </div>
+
+        <div id="orders" class="section">
+            <h2>Riwayat Pesanan</h2>
+            <div id="ordersHeader"></div> <div id="ordersList"></div>
+        </div>
+    </div>
+
+    <div id="paymentModal" class="payment-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Pilih Metode Pembayaran</h2>
+                <button class="close-modal" onclick="closePaymentModal()">✕</button>
+            </div>
+            <div id="paymentMethods"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script> </body>
+</html>
